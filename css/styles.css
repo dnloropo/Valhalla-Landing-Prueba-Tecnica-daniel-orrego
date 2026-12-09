@@ -1,0 +1,157 @@
+                                    /* root de colorcitos */
+:root {
+    --color-bg: #0D121C;
+    --color-surface: #1C2333;
+    --color-footer: #1E293B;
+    --color-accent: #D6F98A;
+    --color-text: #FFFFFF;
+    --color-muted: #8A93A6;
+    --color-on-accent: #0D121C;
+    --color-error: #FF6B6B;
+    --radius-pill: 999px;
+    --radius-card: 24px;
+}
+
+                                        /*  reset y base  */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    line-height: 1.6;
+    color: var(--color-text);
+    background-color: var(--color-bg);
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--color-accent); text-decoration: none; }
+ul { list-style: none; }
+
+                        /*  utilidades  */
+                    /* clase para ocultar texto visualmente pero mantener accesibilidad */
+.visually-hidden {
+    position: absolute; width: 1px; height: 1px;
+    padding: 0; margin: -1px; overflow: hidden;
+    clip: rect(0,0,0,0); border: 0;
+}
+                        /* texto en color acento -->  */
+.text-accent { color: var(--color-accent); }
+                        /* contenedor centrado con padding lateral */
+.wrapper { max-width: 1200px; margin: 0 auto; padding: 0 1.25rem; }
+
+                    /*  etiqueta de seccion (tag con borde pill)  */
+.section-tag {
+    display: inline-block;
+    padding: 0.25rem 1rem;
+    border: 1px solid var(--color-accent);
+    border-radius: var(--radius-pill);
+    color: var(--color-accent);
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-bottom: 1rem;
+}
+
+                    /*  formulario reutilizable (hero y newsletter)  */
+.form-input {
+    width: 100%;
+    padding: 0.75rem 1.25rem;
+    border: 1px solid var(--color-muted);
+    border-radius: var(--radius-pill);
+    background: transparent;
+    color: var(--color-text);
+    font-family: inherit;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+.form-input:focus { border-color: var(--color-accent); }
+.form-input::placeholder { color: var(--color-muted); }
+                            /* boton de accion principal */
+.cta-btn {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background: var(--color-accent);
+    color: var(--color-on-accent);
+    border: none;
+    border-radius: var(--radius-pill);
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s;
+    white-space: nowrap;
+}
+.cta-btn:hover { opacity: 0.85; }
+
+                        /*  header y navegacion  */
+.site-header {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    background: rgba(13, 18, 28, 0.9);
+    backdrop-filter: blur(8px);
+}
+.main-nav { padding: 1rem 0; }
+.nav-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.25rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+                        /* logo como texto en acento */
+.nav-logo {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--color-accent);
+}
+
+                                        /*  menu movil (details/summary, sin js)  */
+.mobile-menu { position: relative; }
+.mobile-menu-btn {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    color: var(--color-text);
+    list-style: none;
+}
+                                        /* quitar triangulo de details en todos los navegadores */
+.mobile-menu-btn::-webkit-details-marker { display: none; }
+.mobile-menu-btn::marker { content: ''; }
+                                        /* enlaces del menu movil: desplegable absoluto */
+.mobile-menu .nav-links {
+    position: absolute;
+    top: 2.5rem; right: 0;
+    background: var(--color-surface);
+    border-radius: var(--radius-card);
+    padding: 1rem 1.5rem;
+    min-width: 180px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+.nav-links a {
+    color: var(--color-text);
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--color-accent); }
+
+                                            /*  hero  */
+.hero {
+    padding: 8rem 0 4rem;
+    text-align: center;
+}
+.hero-content { max-width: 640px; margin: 0 auto; }
+.hero-title {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 1.25rem;
+}
+.hero-text {
+    color: var(--color-muted);
+    font-size: 1rem;
+    margin-bottom: 2rem;
+}
