@@ -155,3 +155,50 @@ ul { list-style: none; }
     font-size: 1rem;
     margin-bottom: 2rem;
 }
+                                                /* formulario del hero: stack en movil */
+.hero-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+                                                        /*  nosotros (about)  */
+.about { padding: 5rem 0; }
+.about-grid { margin-top: 1.5rem; }
+.about h2 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+.about p { color: var(--color-muted); margin-bottom: 1.5rem; }
+                                            /* enlace "conoce mas" con estilo de boton pill -->  */
+.about-link {
+    display: inline-block;
+    padding: 0.5rem 1.25rem;
+    background: var(--color-accent);
+    color: var(--color-on-accent);
+    border-radius: var(--radius-pill);
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: opacity 0.2s;
+}
+.about-link:hover { opacity: 0.85; }
+                                            /* imagen con bordes redondeados -->  */
+.about-img img { border-radius: var(--radius-card); width: 100%; }
+
+                                        /*  servicios  */
+.services { padding: 5rem 0; }
+.services h2 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+}
+.services-cards { display: flex; flex-direction: column; gap: 1.25rem; }
+                                                    /* tarjeta de servicio individual */
+.service-card {
+    background: var(--color-surface);
+    border-radius: var(--radius-card);
+    padding: 1.5rem;
+}
