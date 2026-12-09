@@ -9,8 +9,8 @@ Clan Ritchie — Cohorte 8
 
 ## Enlaces
 
-- Repositorio: https://github.com/dnloropo/Valhalla-landing-Daniel.Orrego
-- Sitio publicado: https://dnloropo.github.io/Valhalla-landing-Daniel.Orrego
+- Repositorio: https://github.com/dnloropo/Valhalla-Landing-Prueba-Tecnica-daniel-orrego
+- Sitio publicado: https://dnloropo.github.io/Valhalla-Landing-Prueba-Tecnica-daniel-orrego
 
 ## Que es esto
 
